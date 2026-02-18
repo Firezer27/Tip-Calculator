@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Tip Calculator</title>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Tip Calculator</h1>
+      <p>Enter the bill amount and tip percentage to calculate the total.</p>
+      <form action="">
+        <label for="bill">Bill amount</label><br />
+        <input
+          type="number"
+          name="bill"
+          id="bill"
+          min="0"
+          oninput="this.value = Math.abs(this.value)"
+        /><br />
+        <label for="tip">Tip percentage</label><br />
+        <input
+          type="number"
+          name="tip"
+          id="tip"
+          min="0"
+          oninput="this.value = Math.abs(this.value)"
+        />
+        <button class="calculate-btn">CALCULATE</button>
+      </form>
+      <div>Total: <span class="total"></span></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
